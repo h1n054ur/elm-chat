@@ -12,7 +12,7 @@ jobs:
   watch:
     runs-on: docker
     container:
-      image: node:22-bookworm
+      image: node:22-bookworm@sha256:a9d1a8d55c021ed343f07bf360b214da01a663c00e1ea1ab925e64b296611a31
     timeout-minutes: 10
     steps:
       - uses: https://data.forgejo.org/actions/checkout@v4
